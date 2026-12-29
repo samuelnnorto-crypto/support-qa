@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.rr-cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.*
+node_modules/

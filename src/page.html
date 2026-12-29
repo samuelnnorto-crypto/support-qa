@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Support QA · Test register</title>
+    <!-- STYLES -->
+  </head>
+  <body>
+    <main>
+      <nav>
+        <b
+          ><svg
+            width="27"
+            height="27"
+            viewBox="0 0 30 30"
+            aria-hidden="true"
+            fill="none"
+            stroke-width="2.5"
+          >
+            <path stroke="#242721" d="M27 15A12 12 0 1 1 15 3" />
+            <path stroke="#168262" d="m9 13 5 5L27 4" /></svg
+          ><span data-label="brand"></span></b
+        ><button id="lang">中文</button>
+      </nav>
+      <header>
+        <div>
+          <h1 data-label="page"></h1>
+          <p data-label="guide"></p>
+        </div>
+        <div class="quick">
+          <button id="reset" data-label="reset"></button
+          ><button id="repair" data-label="repair"></button>
+        </div>
+      </header>
+      <div class="stats">
+        <h2 id="total" aria-live="polite"></h2>
+        <div id="track" class="track" aria-hidden="true"></div>
+        <span id="fail"></span>
+      </div>
+      <div class="frame">
+        <div id="testlist"></div>
+        <section id="detail"></section>
+      </div>
+      <footer>
+        <p data-label="note"></p>
+        <button id="csv" data-label="csv"></button>
+      </footer>
+    </main>
+    <!-- APPLICATION -->
+  </body>
+</html>

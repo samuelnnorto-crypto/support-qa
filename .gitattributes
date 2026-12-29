@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.obj text eol=lf
+*.woff2 binary
+*.csv -text
+*.png binary
+*.jpg binary
+*.webp binary
+*.mp4 binary
+*.pdf binary
